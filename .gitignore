@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+*.h5
+*.pb
+*.tflite
+*.json
+data/
+plantvillage/
+kaggle.json
+.ipynb_checkpoints/
