@@ -2,7 +2,7 @@
 
 > **Deep learning pipeline** — EfficientNet-B4 trained on the PlantVillage dataset to classify 38 plant disease types from leaf images, deployed as an interactive web app.
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://your-app-url.streamlit.app)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://crop-diseasedetection-n3ns44n9mkckxslcg7fgrh.streamlit.app/)
 ![Python](https://img.shields.io/badge/Python-3.10-blue)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-2.13-orange)
 ![License](https://img.shields.io/badge/License-MIT-green)
