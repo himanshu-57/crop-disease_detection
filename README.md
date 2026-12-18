@@ -10,6 +10,7 @@ Upload a photo of a single leaf and the app predicts which of 38 crop-disease or
 - Random horizontal flip and rotation during training
 - Input size 224 x 224, Adam optimizer, 5 epochs, trained on a Kaggle GPU
 - Built with TensorFlow 2.21 and Keras 3.13
+- Model weights are hosted on Hugging Face (himanshu-57/plant-disease-model) and downloaded when the app starts
 
 ## Data
 [PlantVillage dataset](https://www.kaggle.com/datasets/abdallahalidev/plantvillage-dataset) (color images, 54,305 photos, 38 classes), licensed CC BY-NC-SA 4.0.
